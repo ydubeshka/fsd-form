@@ -19,7 +19,9 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@/shared/ui/lib/shadcn-primitives/*": ["src/shared/ui/lib/shadcn-primitives/*"],
+      "@/shared/lib/utils": ["src/shared/lib/utils.ts"]
     }
   },
   "include": [
